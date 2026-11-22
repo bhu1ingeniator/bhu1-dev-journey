@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 400px;
+            width:400px;
+            background-color: blue;
+            display: flex;
+            /* justify-content: center; */
+        }
+        div aside{
+            height: 100px;
+            width: 100px;
+            background-color: aquamarine;
+            border: 2px solid burlywood;
+            animation: task3 5s linear 2s ;
+            
+        }
+        @keyframes task3 {
+            0%{
+                transform: translateX(0);
+                top:0;
+                left:0px;
+            }
+            25%{
+                transform: translateX(300px);
+             
+                top:0;
+                left:300px;
+                background-color: aqua;
+                border-radius: 50px;
+            }
+            50%{
+                left: 300px;
+                top: 300px;
+                background-color: blue;
+            }
+            75%{
+                left:0;
+                top:300px;
+                background-color: bisque;
+            }
+            100%{
+                top:150px;
+                left:150px;
+                background-color: chocolate;
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <aside></aside>
+    </div>
+</body>
+</html>

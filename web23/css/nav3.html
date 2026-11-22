@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+         <style>
+            *{
+                margin: 0%;
+                padding: 0%;
+                box-sizing: border-box;
+            }
+
+            #navbar{
+                height: 70px;
+                width: 100%;
+                background-color: goldenrod;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .logo{
+                height: 70px;
+                width: 20%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .logo img{
+                height: 60px;
+                width: 60px;
+                border-radius: 50%;
+            }
+
+            .menu{
+                height: 70px;
+                width: 60%;
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+            }
+
+            .menu a{
+                text-decoration: none;
+                font-size: 20px;
+                color: bisque;
+            }
+
+            .menu a:hover{
+                color: aqua;
+            }
+
+            .icons{
+                height: 70px;
+                width: 20%;
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+            }
+
+            .icons p{
+                font-size: 20px;
+                color: bisque;
+            }
+
+            section{
+                height: 150vh;
+                width: 100%;
+                background-color: beige;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-evenly;
+                align-items: center;
+            }   
+
+            article{
+                height: 400px;
+                width: 300px;
+                border: 2px solid;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-evenly;
+                align-items: center;
+            }
+
+            article img{
+                height: 200px;
+                width: 250px;
+                border: 2px solid black;  
+            }
+
+            article button{
+                height: 40px;
+                width: 150px;
+                border: none;
+                background-color: goldenrod;
+                color: bisque;
+                font-size: 20px;
+            }
+
+            /* article button:hover{
+                background-color: aqua;
+                color: goldenrod;
+                cursor: pointer;
+            } */
+            
+            article p{
+                font-size: 25px;
+                color: brown;
+            }
+
+            article h3{
+                font-size: 20px;
+                color: pink;
+            }
+         </style>
+
+
+
+</head>
+<body>
+
+    <nav id="navbar">
+        <aside class="logo">
+            <img src="data:image/png;base64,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
+            " alt="">
+        </aside>
+
+        <aside class="menu">
+            <a href="">Home Page</a>
+            <a href="">Mens</a>
+            <a href="">Womens</a>
+            <a href="">Electronics</a>
+            <a href="">kids</a>
+            
+        </aside>
+
+        <aside class="icons">
+            <p><i class="fas fa-user"></i></p>
+            <p><i class="fas fa-search"></i></p>   
+            <p><i class="fas fa-shopping-cart"></i></p> 
+        </aside>
+    </nav>
+
+
+    <section>
+        <article>
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTwI88R5Ov5dzHhIXtriFW8twQPhjnefEUoda-tbuXkolsQJTHSasKO2HI4uXsR6rjJyMRL9BrxQpQdSrxyirfbRrwWrdvfkIbr9ai2rxjmmsI3b7VLn2-a" alt="">
+            <h3>Creame Color T-Shirt</h3>
+            <p>$500</p>
+            <button>Add to Cart</button>
+
+        </article>
+        <article>
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTwI88R5Ov5dzHhIXtriFW8twQPhjnefEUoda-tbuXkolsQJTHSasKO2HI4uXsR6rjJyMRL9BrxQpQdSrxyirfbRrwWrdvfkIbr9ai2rxjmmsI3b7VLn2-a" alt="">
+            <h3>Creame Color T-Shirt</h3>
+            <p>$500</p>
+            <button>Add to Cart</button>
+
+        </article>
+        <article>
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTwI88R5Ov5dzHhIXtriFW8twQPhjnefEUoda-tbuXkolsQJTHSasKO2HI4uXsR6rjJyMRL9BrxQpQdSrxyirfbRrwWrdvfkIbr9ai2rxjmmsI3b7VLn2-a" alt="">
+            <h3>Creame Color T-Shirt</h3>
+            <p>$500</p>
+            <button>Add to Cart</button>
+
+        </article>
+        <article>
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTwI88R5Ov5dzHhIXtriFW8twQPhjnefEUoda-tbuXkolsQJTHSasKO2HI4uXsR6rjJyMRL9BrxQpQdSrxyirfbRrwWrdvfkIbr9ai2rxjmmsI3b7VLn2-a" alt="">
+            <h3>Creame Color T-Shirt</h3>
+            <p>$500</p>
+            <button>Add to Cart</button>
+
+        </article>
+        <article>
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTwI88R5Ov5dzHhIXtriFW8twQPhjnefEUoda-tbuXkolsQJTHSasKO2HI4uXsR6rjJyMRL9BrxQpQdSrxyirfbRrwWrdvfkIbr9ai2rxjmmsI3b7VLn2-a" alt="">
+            <h3>Creame Color T-Shirt</h3>
+            <p>$500</p>
+            <button>Add to Cart</button>
+
+        </article>
+        <article>
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTwI88R5Ov5dzHhIXtriFW8twQPhjnefEUoda-tbuXkolsQJTHSasKO2HI4uXsR6rjJyMRL9BrxQpQdSrxyirfbRrwWrdvfkIbr9ai2rxjmmsI3b7VLn2-a" alt="">
+            <h3>Creame Color T-Shirt</h3>
+            <p>$500</p>
+            <button>Add to Cart</button>
+
+        </article>
+        <article>
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTwI88R5Ov5dzHhIXtriFW8twQPhjnefEUoda-tbuXkolsQJTHSasKO2HI4uXsR6rjJyMRL9BrxQpQdSrxyirfbRrwWrdvfkIbr9ai2rxjmmsI3b7VLn2-a" alt="">
+            <h3>Creame Color T-Shirt</h3>
+            <p>$500</p>
+            <button>Add to Cart</button>
+
+        </article>
+        <article>
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTwI88R5Ov5dzHhIXtriFW8twQPhjnefEUoda-tbuXkolsQJTHSasKO2HI4uXsR6rjJyMRL9BrxQpQdSrxyirfbRrwWrdvfkIbr9ai2rxjmmsI3b7VLn2-a" alt="">
+            <h3>Creame Color T-Shirt</h3>
+            <p>$500</p>
+            <button>Add to Cart</button>
+
+        </article>
+        
+    </section>
+    
+</body>
+</html>

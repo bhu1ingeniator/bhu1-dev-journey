@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: antiquewhite;
+        }
+
+        .rubics-cube {
+            height: 200px;
+            width: 200px;
+            perspective:600px ;
+        }
+
+        .cube {
+            height: 200px;
+            width: 200px;
+            transform-style: preserve-3d;
+            position: relative;
+            animation: spin 10s infinite linear;
+        }
+
+        .side {
+            height: 200px;
+            width: 200px;
+            border: 1px solid;
+            display: flex;
+            justify-content: space-between;
+            position: absolute;
+        }
+
+        .front {
+            background-color: red;
+            transform: translateZ(100px);
+        }
+
+        .back {
+            background-color: blue;
+            transform: rotateY(180deg) translateZ(100px);
+        }
+
+        .top {
+            background-color: yellow;
+            transform: rotateY(90deg) translateZ(100px);
+
+        }
+
+        .bottom {
+            background-color: green;
+            transform: rotateY(-90deg) translateZ(100px);
+        }
+
+        .left {
+            background-color: orange;
+            transform: rotateX(90deg) translateZ(100px);
+
+        }
+
+        .right {
+            background-color: white;
+            transform: rotateX(-90deg) translateZ(100px);
+
+        }
+
+        .cube-row {
+            height: 100%;
+            width: 100%;
+            border: 1px solid;
+        }
+
+        .cube-cells {
+            height: 65px;
+            border: 1px solid;
+        }
+        @keyframes spin {
+            0% {
+                transform: rotateX(0deg) rotatey(0deg);
+            }
+
+            100% {
+                transform: rotateX(360deg) rotatey(720deg);
+
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="rubics-cube">
+        <section class="cube">
+            <aside class="side front">
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+            </aside>
+            <aside class="side back">
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+            </aside>
+            <aside class="side top">
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+            </aside>
+            <aside class="side bottom">
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+            </aside>
+            <aside class="side left">
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+            </aside>
+            <aside class="side right">
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+                <article class="cube-row">
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                    <div class="cube-cells"></div>
+                </article>
+            </aside>
+        </section>
+    </main>
+</body>
+
+</html>

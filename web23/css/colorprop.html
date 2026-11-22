@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section{
+            height: 500px;
+            width: 500px;
+            border-width: 10px;
+            border-style: solid;
+            border-color: brown;
+            display:flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        aside{
+            height: 100px;
+            width: 100px;
+            /* border-width: 10px; */
+            border-style: solid;
+            border-color: lightblue;
+        }
+
+        #box1{
+            /* background-color: crimson; */
+            background:linear-gradient( crimson, darkorange, blue, rebeccapurple);
+        }
+
+        #box2{
+            /* background-color: darkorange; */
+            background:repeating-linear-gradient( darkorange, gold, limegreen, rgb(115, 12, 0) 26px);
+        }
+
+        #box3{
+            /* background-color: gold; */
+            background:radial-gradient(red, yellow,purple);
+        }
+
+        #box4{
+            /* background-color: rgb(115, 12, 0); */
+            background:repeating-radial-gradient(darkred,lightblue,black,white)
+        }
+        
+        #box5{
+            /* background-color: rgba(140, 160, 255, 0.9); */
+            background:linear-gradient(orange 33%,white 33%, white 66%,green 66%);
+            border:none;
+            height: 300px;
+            width: 300px;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .img{
+            height: 100px;
+            width: 100px;
+            border-radius: 100%;
+        }
+
+        
+
+    </style>
+</head>
+<body>
+    <section>
+        <aside id="box1"></aside>
+        <aside id="box2"></aside>
+        <aside id="box3"></aside>
+        <aside id="box4"></aside>
+        <aside id="box5">
+            <img src="./ashoka chakra.png" alt="map" class="img">
+        </aside>
+        <aside id="box6"></aside>
+    </section>
+</body>
+</html>

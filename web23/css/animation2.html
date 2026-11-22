@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            background-color: bisque;
+        }
+        .container{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .ball{
+            height: 40px;
+            width: 40px;
+            background-color: blueviolet;
+            border-radius: 50%;
+            
+        }
+        .ball1{
+            animation-delay: 0s;
+        }
+        .ball2{
+            animation-delay: 0.2s;
+        }
+        .ball3{
+            animation-delay: 0.4s;
+        }
+
+
+        /* div aside{
+            height: 100px;
+            width: 100px;
+            background-color: burlywood;
+            border-radius: 50%;
+            animation: task2 3s linear 1s 5 ;
+        } */
+
+        @keyframes task2 {
+            0%{
+                transform: translatey(0);
+            }
+            100%{
+                transform: translatey(-100px);
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="ball ball1"></div>
+        <div class="ball ball2"></div>
+        <div class="ball ball3"></div>
+     <!-- <aside>    </aside> -->
+        </div>
+</body>
+</html>

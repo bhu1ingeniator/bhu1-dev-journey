@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+
+div{
+        height: 120vh;
+        width: 100%;
+        background-color: skyblue;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+    }
+
+        /* *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        } */
+
+        #navbar{
+            height: 70px;
+            width: 100%;
+            background-color: skyblue;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo{
+            height: 70px;
+            width: 20%;
+            /* flex-basis: 10%; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo img{
+            height: 60px;
+            width: 60px;
+            border-radius: 50%;
+        }
+        
+        .menu{
+            height: 75%;
+            width: 60%;
+            flex-basis: 85%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        .menu a{
+            text-decoration: none;
+            font-size: 20px;
+            color: aliceblue;
+        }
+
+        .menu a:hover{
+            color: black;
+        }
+
+        .icons{
+            height: 75%;
+            width: 20%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        .ions p{
+            font-size: 25px;
+            color: bisque;
+        }
+
+        section{
+            height: 150vh;
+            width: 100px;
+            background-color: aliceblue;
+            display: flex;
+            flex-basis: 100%;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        article{
+            height: 400px;
+            width: 300px;
+            border: 2px solid;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        article img{
+            height: 250px;
+            width: 250px;
+            border:2px solid black;
+        }
+
+        article h3{
+            font-size: 26px;
+            color: rgb(107, 22, 13);
+        }
+
+        article p{
+            font-size: 25px;
+            color: rgb(107, 22, 173);
+        }
+
+        article button{
+            height: 30px;
+            width: 100px;
+            background-color: skyblue;
+            color: aliceblue;
+            border: none;
+            font-size: 15px;
+        }
+
+        /* Section .icons{
+            flex-basis: 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        } */
+     </style>
+
+
+
+</head>
+<body>
+
+    <nav id="navbar">
+        <aside class="logo">
+            <img src="./onlineshoplogo.png" alt="logo" >
+        </aside>
+
+
+        <aside class="menu">
+            <a href="#">Home page</a>
+            <a href="#">Mens</a>
+            <a href="#">Womens</a>
+            <a href="#">Kids</a>
+            <a href="#">Electronics</a>
+        </aside>
+
+        <aside class="icons">
+            <p>👤</p>
+            <p><i class="fas fa-search"></i></p>
+             <!-- <p><i class="fas fa-user"></i></p>  
+            <p><i class="fas fa-shopping-cart"></i></p> -->
+        </aside>
+    </nav>
+
+    <div>
+        <section>
+            <article>
+                <img src="./rcbhoodie.jpg" alt="product image" >
+                <h3>hoodie</h3>
+                <p>$19.99</p>
+                <button>add to cart</button>
+            </article>
+
+            <article>
+                <img src="./rcbhoodie.jpg" alt="product image" >
+                <h3>hoodie</h3>
+                <p>$19.99</p>
+                <button>add to cart</button>
+            </article>
+
+            <article>
+                <img src="./rcbhoodie.jpg" alt="product image" >
+                <h3>hoodie</h3>
+                <p>$19.99</p>
+                <button>add to cart</button>
+            </article>
+
+            <article>
+                <img src="./rcbhoodie.jpg" alt="product image" >
+                <h3>hoodie</h3>
+                <p>$19.99</p>
+                <button>add to cart</button>
+            </article>
+
+            <article>
+                <img src="./rcbhoodie.jpg" alt="product image" >
+                <h3>hoodie</h3>
+                <p>$19.99</p>
+                <button>add to cart</button>
+            </article>
+
+        </section>
+    </div>
+</body>
+</html>

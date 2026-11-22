@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+}
+.container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.ball {
+    width: 40px;
+    height: 40px;
+    background-color: rgb(75, 255, 30);
+    border-radius: 50%;
+    animation: bounce 0.6s infinite alternate ease-in-out;
+}
+.ball1 {
+    animation-delay: 0s;
+}
+
+.ball2 {
+    animation-delay: 0.2s;
+}
+
+.ball3 {
+    animation-delay: 0.4s;
+}
+@keyframes bounce {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(+100px);
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="ball ball1"></div>
+        <div class="ball ball2"></div>
+        <div class="ball ball3"></div>
+    </div>
+</body>
+</html>

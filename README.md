@@ -7,6 +7,18 @@ Welcome to my GitHub learning repository!
 - CSS
 - Java
 - Data Structures and Algorithms
+- JDBC
+- HIBERNATE
+- Springboot
+- AI
+- GenAI
+- LLM
+- RAG
+- Agentic-AI
+- OOPS
+- Computer networks
+- operating systems
+- system design
 
 ## Goals
 - Practice coding daily.
@@ -17,12 +29,3 @@ Welcome to my GitHub learning repository!
 ## Motto
 Learn. Practice. Build. Repeat.
 
-## Day 1 – Git and GitHub
-
-- Installed Git on Windows.
-- Learned Git initialization.
-- Practiced staging and committing.
-- Connected local repository to GitHub.
-- Successfully pushed my first repository.
-
-Status: Completed!

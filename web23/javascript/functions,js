@@ -1,0 +1,29 @@
+//function with parameters
+
+// function wish(name){
+//     console.log("Good Morning " + name);
+
+//     console.log('Good Afternoon $ {name}');
+// }
+// //?function with return type
+
+// function addd(){
+//     return 10 + 20;
+// }
+
+// //? function with parameters and return type
+
+// function add(n1, n2){
+//     return n1 + n2;
+// }
+
+// console.log(add(10, 20));
+
+// function greetings(name){
+//     return `hello ${name}`
+    
+// }
+// console.log(greetings("ullas"))
+
+
+

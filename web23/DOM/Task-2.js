@@ -65,6 +65,8 @@ async function getUsers() {
         let button = document.createElement("button");
 
         button.innerText = "View Details";
+        
+        
 
         button.addEventListener("click", () => {
 

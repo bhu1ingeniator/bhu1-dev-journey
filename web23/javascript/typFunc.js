@@ -1,28 +1,29 @@
 
 //? 1. anonymous function
 //example-1
-// function(){
-//     console.log("this is a function");
-// }
+let anonymousFunction = function(){
+    console.log("this is a function");
+}
+anonymousFunction()
 
 // --------------------------------------------------------------------------------
 
 //? 2. named function
 //example-1
-// function greetings(){
-//     console.log("hello world")
-// }
-// greetings()
+function greetings(){
+    console.log("hello world")
+}
+greetings()
 
 // // --------------------------------------------------------------------------------
 
 // //? 3. function with expression
 
 // //example-1
-// let wish = function greetings(){
-//     console.log("function with expression")
-// }
-// wish();
+let wish = function greetings(){
+    console.log("function with expression")
+}
+wish();
 
 // //example-2
 // let res = function(){
@@ -34,19 +35,19 @@
 
 // //? 4. first class function
 // //example-1
-// let addition = function(n1, n2){
-//     console.log(n1 + n2)
-// }
-// addition(5, 10);
+let addition = function(n1, n2){
+    console.log(n1 + n2)
+}
+addition(5, 10);
 
 // // --------------------------------------------------------------------------------
 
 // //? 5. arrow function
 
-// let arrFunc = () => {
-//     console.log("i am a arrow function")
-// }
-// arrFunc();
+let arrFunc = () => {
+    console.log("i am a arrow function")
+}
+arrFunc();
 
 // //!implicite return [without return keyword]
 
@@ -68,9 +69,9 @@
 // //? 6. immediately invoked function expression (IIFE)
 
 // //example-1
-// (function(){
-//     console.log("this is IIFE function")
-// })();
+(function(){
+    console.log("this is IIFE function")
+})();
 
 // //example-2
 // (function(n1, n2) {
@@ -81,15 +82,15 @@
 // // --------------------------------------------------------------------------------
 // //? 7. Nested function
 // //example-1
-// function parent(){
-//     console.log("this is parent function")
+function parent(){
+    console.log("this is parent function")
 
-//     function child(){
-//         console.log("this is child function")
-//     }
-//     child();
-// }   
-// parent();
+    function child(){
+        console.log("this is child function")
+    }
+    child();
+}   
+parent();
 
 // //? javascript closure
 // //example-1

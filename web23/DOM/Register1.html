@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset{
+            background-color: antiquewhite;
+        }
+    </style>
+</head>
+<body>
+     <form>
+        <fieldset>
+            <legend>My Form</legend>
+            <label for="user">Username:</label>
+            <input type="text" name="user" id="user" placeholder="Enter the Username"><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Enter the Email"><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" placeholder="Enter the Password"><br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" name="age" id="age" placeholder="age"><br><br>
+
+            <label for="phnum">Ph Number:</label>
+            <input type="tel" maxlength="10" minlength="10" name="phnum" id="phnum" placeholder="Enter the Phone Number"><br><br>
+
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </fieldset>
+    </form>
+
+
+    <h2>user Details</h2>
+    <p id="display-user">Username:</p>
+    <p id="display-email">Email:</p>
+    <p id="display-password">Password:</p>
+    <p id="display-age">Age:</p>
+    <p id="display-phnum">Phnum:</p>
+</body>
+
+<script src="./Register1.js"></script>
+</html>

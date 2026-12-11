@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student ID Card</title>
+    <link rel="stylesheet" href="./id.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Student Registration</h2>
+
+        <div class="form">
+            <input type="text" id="name" placeholder="Enter Name">
+            <input type="text" id="roll" placeholder="Enter Roll Number">
+            <input type="text" id="dept" placeholder="Enter Department">
+            <input type="email" id="email" placeholder="Enter Email">
+            <input type="text" id="college" placeholder="Enter College Name">
+            <input type="file" id="photo" accept="image/*">
+
+            <button onclick="generateID()">Register</button>
+        </div>
+
+        <div class="id-card" id="idCard">
+
+            <div class="header">
+                <h3>STUDENT ID CARD</h3>
+                <p>ABC COLLEGE</p>
+            </div>
+
+            <img id="displayPhoto" src="https://via.placeholder.com/100">
+
+            <h2 id="displayName">Student Name</h2>
+
+            <div class="details">
+                <p><b>Roll No:</b> <span id="displayRoll">---</span></p>
+                <p><b>Department:</b> <span id="displayDept">---</span></p>
+                <p><b>Email:</b> <span id="displayEmail">---</span></p>
+                <p><b>College:</b> <span id="displayCollege">---</span></p>
+            </div>
+
+            <div class="footer">
+                <p>Valid Student ID</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="./id.js"></script>
+</body>
+</html>
